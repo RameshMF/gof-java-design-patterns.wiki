@@ -1,5 +1,6 @@
 Welcome to the gof-java-design-patterns wiki!
-```@GET
+```java
+        @GET
 	@Path("/getNumber")
 	public String getNumber(@Context HttpHeaders httpheaders, @QueryParam("number") String number) throws Exception {
 		JsonObject json = new JsonObject();
@@ -20,3 +21,4 @@ Welcome to the gof-java-design-patterns wiki!
 		}
 		return response;
 	}
+```
