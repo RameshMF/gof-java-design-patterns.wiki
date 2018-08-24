@@ -35,9 +35,9 @@ Clients call operations on an Adapter instance. In turn, the adapter callsAdapte
 
 Digram here
 
-The client makes a request to the adapter by calling a method on it using the target interface.
-The adapter translate the request into one or more calls on adaptee using adaptee interface.
-The client recieves the results of the client and never knows there is an adapter doing translation.
+* The client makes a request to the adapter by calling a method on it using the target interface.
+* The adapter translate the request into one or more calls on adaptee using adaptee interface.
+* The client recieves the results of the client and never knows there is an adapter doing translation.
 
 ## Source code
 Step 1 : Create a **CreditCard** interface (Target interface).
