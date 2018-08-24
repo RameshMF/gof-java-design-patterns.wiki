@@ -202,6 +202,7 @@ public class BankManager implements Employee {
 } // End of the BankManager class.
 ```
 Step 3 : Create a **Cashier** class that will be treated as a **leaf** and it will implement to the Employee interface.
+```java
 public class Cashier implements Employee {
     /* 
          In this class,there are many methods which are not applicable to cashier because 
