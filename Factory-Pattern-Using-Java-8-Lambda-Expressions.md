@@ -132,19 +132,18 @@ Circle circle = circleSupplier.get();
 
 Using this technique, we could rewrite the previous code by creating a Map that maps a shape name to its constructor:
 ```java
-public Shape getShape(ShapeType shapeType) {
-	Supplier<Shape> shape = map.get(shapeType);
-	if (shape != null) {
-		return shape.get();
-	}
-	throw new IllegalArgumentException("No such shape " + shapeType.name());
+final static Map<ShapeType, Supplier<Shape>> map = new HashMap<>();
+static {
+	map.put(ShapeType.CIRCLE, Circle::new);
+	map.put(ShapeType.RECTANGLE, Rectangle::new);
+	map.put(ShapeType.SQUARE, Square::new);
 }
 ```
 We can now use this Map to instantiate different shapes, just as we did with the previous factory code:
 ```java
 package net.javaguides.corejava.factorypattern;
 
-import java.util.HashMap;
+ import java.util.HashMap;
 import java.util.Map;
 import java.util.function.Supplier;
 
